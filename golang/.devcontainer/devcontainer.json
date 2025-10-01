@@ -1,0 +1,21 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the 
+// README at: https://github.com/devcontainers/templates/tree/main/src/alpine 
+{ 
+  "name": "Play Golang", 
+  "image": "golang:latest", 
+  "workspaceFolder": "/workspace", 
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached", 
+  "customizations": { 
+    "vscode": { 
+      "settings": { 
+        "terminal.integrated.defaultProfile.linux": "bash"
+      },
+      "extensions": [ 
+        "golang.go", 
+        "ms-azuretools.vscode-docker", 
+        "eamodio.gitlens", 
+        "mhutchie.git-graph" 
+      ]
+    }
+  }
+}

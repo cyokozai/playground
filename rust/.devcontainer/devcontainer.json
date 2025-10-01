@@ -1,0 +1,21 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the 
+// README at: https://github.com/devcontainers/templates/tree/main/src/alpine 
+{ 
+  "name": "Play Rust", 
+  "image": "rust:latest", 
+  "workspaceFolder": "/workspace", 
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached", 
+  "customizations": { 
+    "vscode": { 
+      "settings": { 
+        "terminal.integrated.defaultProfile.linux": "bash"
+      },
+      "extensions": [ 
+        "rust-lang.rust-analyzer",
+        "ms-azuretools.vscode-docker", 
+        "eamodio.gitlens", 
+        "mhutchie.git-graph" 
+      ]
+    }
+  }
+}
